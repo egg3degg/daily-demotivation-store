@@ -52,7 +52,19 @@ footer a{color:#ddd}
 .legal p,.legal li{color:#d8d8cc}
 .soon{display:none;margin-top:14px;background:#1f211d;border:1px solid var(--lime);padding:12px 14px;border-radius:8px}
 .soon.show{display:block}
-@media(max-width:820px){nav .btn.ghost{display:none}.hero{grid-template-columns:1fr}.lines{grid-template-columns:1fr}.inside{grid-template-columns:1fr}.previews{grid-template-columns:repeat(2,1fr)}}
+
+/* Reviews */
+.reviews .review{background:#1f211d;border:1px solid #2c2e29;border-radius:10px;padding:22px 24px}
+.reviews .review-real{border:2px solid var(--lime);margin:0 0 52px;max-width:760px}
+.reviews .review blockquote{margin:12px 0 14px;font-size:19px;font-weight:700;line-height:1.45}
+.reviews .review-real blockquote{font-size:22px}
+.reviews .stars{color:var(--lime);letter-spacing:3px;font-size:18px;line-height:1;margin:0}
+.reviews .who{margin:0;font-family:"Space Mono",ui-monospace,monospace;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;font-size:11px;color:var(--muted);line-height:1.5}
+.reviews .review-real .who{color:var(--lime)}
+.reviews .expect-note{margin:-8px 0 22px;color:#d8d8cc;max-width:40em}
+.reviews .expect-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+
+@media(max-width:820px){nav .btn.ghost{display:none}.hero{grid-template-columns:1fr}.lines{grid-template-columns:1fr}.inside{grid-template-columns:1fr}.previews{grid-template-columns:repeat(2,1fr)}.reviews .expect-grid{grid-template-columns:1fr}.reviews .review blockquote{font-size:18px}.reviews .review-real blockquote{font-size:19px}}
 
 /* Link-in-bio (/links/) */
 .bio{min-height:100dvh;display:flex;flex-direction:column;align-items:center;max-width:440px;margin:0 auto;padding:52px 22px 36px;text-align:center}
