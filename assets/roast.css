@@ -1,0 +1,27 @@
+/* /roast/ page */
+.rhero{padding:44px 0 36px;max-width:760px}
+.rhero h1{font-size:clamp(44px,8vw,84px)}
+.rhero h1 span{color:var(--lime)}
+.rhero .sub{font-size:19px;color:#d8d8cc}
+.pending{background:#2a2410;border:1.5px solid var(--lime);color:var(--cream);padding:12px 16px;border-radius:8px;margin:18px 0;font-size:14px}
+.pending b{color:var(--lime)}
+.gets{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.exs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.exs figure{margin:0}.exs img,.exs video{width:100%;height:auto;border-radius:8px;border:2px solid var(--ink);background:#000;display:block}
+.exs figcaption{font-size:13px;color:#4a4b44;margin-top:8px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:0;list-style:none;margin:0}
+.steps li{counter-increment:s;background:#1f211d;border:1px solid #2c2e29;border-radius:10px;padding:20px}
+.steps li:before{content:counter(s);font-family:Anton,sans-serif;font-size:34px;color:var(--lime);display:block}
+form.order{color:var(--cream);background:#1f211d;border:1px solid #2c2e29;border-radius:12px;padding:24px;max-width:640px}
+form.order label{display:block;font-weight:700;margin:16px 0 6px}
+form.order .hint{display:block;font-weight:400;font-size:13px;color:#aaa;margin-top:2px}
+form.order input[type=text],form.order input[type=email],form.order textarea,form.order select{width:100%;font:inherit;color:var(--cream);background:#111310;border:1.5px solid #3a3d36;border-radius:6px;padding:12px}
+form.order textarea{min-height:84px;resize:vertical}
+form.order input:focus,form.order textarea:focus,form.order select:focus{outline:2px solid var(--lime);outline-offset:1px}
+form.order .row{display:flex;gap:18px;flex-wrap:wrap}form.order .row label{display:flex;gap:8px;align-items:center;font-weight:400;margin:6px 0}
+form.order .ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:#d8d8cc}
+form.order .ok input{margin-top:5px}
+form.order button.btn{width:100%;margin-top:22px}
+form.order button[disabled]{opacity:.45;cursor:not-allowed;transform:none}
+.rules{columns:2;column-gap:36px;padding-left:20px}.rules li{margin:0 0 10px;break-inside:avoid}
+@media(max-width:820px){.gets,.exs,.steps{grid-template-columns:1fr}.exs figure{max-width:360px}.rules{columns:1}}
