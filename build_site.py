@@ -61,7 +61,7 @@ idx = head("The Anti-Hustle Bundle · Daily Dose of Demotivation","An 18-page pr
 ''' + foot("")
 open("index.html","w").write(idx)
 
-thanks = head("Thank you · Daily Dose of Demotivation","Your Anti-Hustle Bundle is on its way.","../") + f'''
+thanks = head("Thank you · Daily Dose of Demotivation","Your Anti-Hustle Bundle is on its way.","../","thanks/") + f'''
 <div class="wrap legal" style="text-align:center;margin:0 auto;padding:40px 22px 80px">
  <img src="../assets/logo_mark.png" alt="" style="width:140px">
  <h1>THANK YOU. THAT WAS A LOT OF EFFORT.</h1>
@@ -73,11 +73,11 @@ thanks = head("Thank you · Daily Dose of Demotivation","Your Anti-Hustle Bundle
 </div>''' + foot("../")
 open("thanks/index.html","w").write(thanks)
 
-privacy = head("Privacy Policy · Daily Dose of Demotivation","Privacy policy for Daily Dose of Demotivation, its store and its social media publishing app.","../") + f'''
+privacy = head("Privacy Policy · Daily Dose of Demotivation","Privacy policy for Daily Dose of Demotivation, its store and its social media publishing app.","../","privacy/") + f'''
 <div class="wrap legal">
 <h1>PRIVACY POLICY</h1>
 <p class="small">Last updated: 28 November 2026</p>
-<p>This policy covers the website at egg3degg.github.io/daily-demotivation-store (and any domain it moves to), the digital products sold there, and the “Daily Dose of Demotivation” publishing app we use to post our own content to Instagram, Facebook and YouTube. “We” means Daily Dose of Demotivation.</p>
+<p>This policy covers the website at demotivation.shaolinpanda.com (previously egg3degg.github.io/daily-demotivation-store), the digital products sold there, and the “Daily Dose of Demotivation” publishing app we use to post our own content to Instagram, Facebook and YouTube. “We” means Daily Dose of Demotivation.</p>
 
 <h2>Short version</h2>
 <p>We collect as little as possible. We don't sell data. We don't run ads or trackers on this site.</p>
@@ -112,7 +112,7 @@ privacy = head("Privacy Policy · Daily Dose of Demotivation","Privacy policy fo
 </div>''' + foot("../")
 open("privacy/index.html","w").write(privacy)
 
-terms = head("Terms & Refunds · Daily Dose of Demotivation","Terms of sale, licence and refund policy.","../") + f'''
+terms = head("Terms & Refunds · Daily Dose of Demotivation","Terms of sale, licence and refund policy.","../","terms/") + f'''
 <div class="wrap legal">
 <h1>TERMS &amp; REFUND POLICY</h1>
 <p class="small">Last updated: 28 November 2026</p>
