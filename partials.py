@@ -12,5 +12,5 @@ def head(title, desc, root, path=""):
 def foot(root):
     return f'''<footer><div class="wrap"><div class="row">
 <div>© 2026 Daily Dose of Demotivation. Made with roughly 60% effort.</div>
-<div><a href="{IG}">Instagram</a> · <a href="{YT}">YouTube</a> · <a href="{FB}">Facebook</a> · <a href="{root}privacy/">Privacy</a> · <a href="{root}terms/">Terms &amp; refunds</a> · <a href="mailto:{EMAIL}">Contact</a></div>
+<div><a href="{root}links/">Links</a> · <a href="{IG}">Instagram</a> · <a href="{YT}">YouTube</a> · <a href="{FB}">Facebook</a> · <a href="{root}privacy/">Privacy</a> · <a href="{root}terms/">Terms &amp; refunds</a> · <a href="mailto:{EMAIL}">Contact</a></div>
 </div></div></footer></body></html>'''

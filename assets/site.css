@@ -53,3 +53,16 @@ footer a{color:#ddd}
 .soon{display:none;margin-top:14px;background:#1f211d;border:1px solid var(--lime);padding:12px 14px;border-radius:8px}
 .soon.show{display:block}
 @media(max-width:820px){nav .btn.ghost{display:none}.hero{grid-template-columns:1fr}.lines{grid-template-columns:1fr}.inside{grid-template-columns:1fr}.previews{grid-template-columns:repeat(2,1fr)}}
+
+/* Link-in-bio (/links/) */
+.bio{min-height:100dvh;display:flex;flex-direction:column;align-items:center;max-width:440px;margin:0 auto;padding:52px 22px 36px;text-align:center}
+.bio .avatar{width:132px;height:132px;border-radius:50%;border:2px solid var(--lime);object-fit:cover;background:#111;display:block}
+.bio h1{font-size:clamp(26px,7vw,34px);margin:20px 0 10px;letter-spacing:.4px}
+.bio h1 b{color:var(--lime);font-weight:400}
+.bio .tagline{color:#d8d8cc;margin:0 0 28px;font-size:16px;line-height:1.45;max-width:22em}
+.bio .stack{display:flex;flex-direction:column;gap:12px;width:100%}
+.bio .stack .btn{width:100%;text-align:center;padding:16px 18px;font-size:20px;line-height:1.15}
+.bio .stack .btn .sub{display:block;font-family:"Space Mono",ui-monospace,monospace;font-size:11px;letter-spacing:1.2px;margin-top:7px;font-weight:700;text-transform:uppercase}
+.bio .home{margin-top:auto;padding-top:36px;color:#aaa;font-size:14px}
+.bio .home a{color:#ddd}
+.bio .stack a:focus-visible,.bio .home a:focus-visible{outline:2px solid var(--lime);outline-offset:3px}

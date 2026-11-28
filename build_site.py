@@ -134,3 +134,37 @@ terms = head("Terms & Refunds · Daily Dose of Demotivation","Terms of sale, lic
 <div style="height:40px"></div>
 </div>''' + foot("../")
 open("terms/index.html","w").write(terms)
+
+CHECKOUT = "https://checkout.dodopayments.com/buy/pdt_0NswEXd8W95GhlGz1Y9qD?redirect_url=https://demotivation.shaolinpanda.com/thanks/"
+
+free = head("Permission Slip to Quit · Daily Dose of Demotivation","Official permission to stop doing the thing you already know you should stop doing.","../","free/") + f'''
+<div class="wrap legal" style="text-align:center;margin:0 auto;padding:40px 22px 80px">
+ <img src="../assets/logo_mark.png" alt="" style="width:140px">
+ <h1>PERMISSION SLIP TO QUIT</h1>
+ <p style="font-size:19px">Official permission to stop doing the thing you already know you should stop doing. Print it, fill it in, and stop apologising.</p>
+ <p style="margin-top:26px"><a class="btn" href="Permission-Slip-to-Quit.pdf">Download the free PDF</a></p>
+ <p class="small" style="margin-top:22px"><a href="../links/">All links</a> · <a href="../">The store</a></p>
+</div>''' + foot("../")
+open("free/index.html","w").write(free)
+
+links = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Links · Daily Dose of Demotivation</title><meta name="description" content="Motivational culture sells pretty lies. We sell the receipt. Official links for Daily Dose of Demotivation.">
+<meta property="og:title" content="Links · Daily Dose of Demotivation"><meta property="og:description" content="Motivational culture sells pretty lies. We sell the receipt."><meta property="og:image" content="https://demotivation.shaolinpanda.com/assets/og.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://demotivation.shaolinpanda.com/links/"><meta property="og:url" content="https://demotivation.shaolinpanda.com/links/"><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"><meta name="theme-color" content="#161815"></head>
+<body>
+<main class="bio">
+ <img class="avatar" src="../assets/avatar.png" width="320" height="320" alt="Daily Dose of Demotivation">
+ <h1>DAILY DOSE OF <b>DE</b>MOTIVATION</h1>
+ <p class="tagline">Motivational culture sells pretty lies. We sell the receipt.</p>
+ <div class="stack">
+  <a class="btn" href="{CHECKOUT}">Get the Demotivation Bundle<span class="sub">$7 / ₹299 · launch code FIRST50DD</span></a>
+  <a class="btn ghost" href="../free/">Free Permission Slip to Quit</a>
+  <a class="btn ghost" href="{IG}">Instagram</a>
+  <a class="btn ghost" href="{YT}">YouTube</a>
+  <a class="btn ghost" href="{FB}">Facebook</a>
+  <a class="btn ghost" href="mailto:{EMAIL}">Email nothing@shaolinpanda.com</a>
+ </div>
+ <p class="home"><a href="../">The store</a><br>© 2026 Daily Dose of Demotivation. Made with roughly 60% effort.</p>
+</main>
+</body></html>'''
+open("links/index.html","w").write(links)
