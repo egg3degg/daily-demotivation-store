@@ -6,8 +6,9 @@ idx = head("The Anti-Hustle Bundle · Daily Dose of Demotivation","An 18-page pr
   <h1>THE ANTI-HUSTLE <span>BUNDLE</span></h1>
   <p class="sub">An 18-page field guide to lowering your standards, quitting the wrong things and surviving productivity culture at 60% effort. Plus the 2027 Anti-Motivation Calendar.</p>
   <div class="price" id="buy"><span class="amt" data-price>$7</span><span class="note">one-time · instant download</span></div>
+  <p class="small" style="margin:0 0 14px">Plus local taxes where applicable, calculated at checkout.</p>
   <a class="btn" data-buy href="#soon">Get it now (with minimal effort)</a>
-  <p class="small">Launch offer: code <span class="code" data-code>FIRST50</span> — <span data-launch>$2 off for the first 50 buyers</span>.</p>
+  <p class="small">Launch offer: code <span class="code" data-code>FIRST50DD</span> — <span data-launch>$2 off for the first 50 buyers</span>.</p>
   <div class="soon" id="soon"><b>Checkout opens very soon.</b> We're doing this at a sustainable pace. Follow <a href="{IG}">@the.daily.demotivation</a> and we'll post the moment it's live. Meanwhile, grab the <a href="free/Permission-Slip-to-Quit.pdf">free Permission Slip to Quit</a>.</div>
  </div>
  <img src="assets/hero.jpg" alt="The Anti-Hustle Field Guide cover, a 2027 calendar page and the Certificate of Bare Minimum Achievement" width="1600" height="1200">
@@ -55,7 +56,7 @@ idx = head("The Anti-Hustle Bundle · Daily Dose of Demotivation","An 18-page pr
  <details><summary>Can I share it?</summary><p>Personal use only. Print as many copies as you like for yourself. Please share the link, not the file.</p></details>
  <details><summary>What's the refund policy?</summary><p>If the files don't download or are broken, we'll fix it or refund you. Email us within 14 days. Details in our <a href="terms/">terms</a>.</p></details>
  <details><summary>Who handles payment?</summary><p>Checkout is run by Dodo Payments, our merchant of record. They handle the card or UPI payment, taxes and your receipt. We never see your card details.</p></details>
- <details><summary>Prices in my currency?</summary><p>The price is in USD. Visitors in India see the INR price. Your bank may convert other currencies.</p></details>
+ <details><summary>Prices in my currency? Any tax?</summary><p>The price is in USD; buyers in India pay INR. Local sales tax or VAT is added at checkout where applicable (Dodo Payments calculates and pays it). Your bank may convert other currencies.</p></details>
 </div></section>
 <script src="assets/config.js"></script><script src="assets/store.js"></script>
 ''' + foot("")
