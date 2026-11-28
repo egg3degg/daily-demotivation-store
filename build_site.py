@@ -1,0 +1,135 @@
+from partials import *
+idx = head("The Anti-Hustle Bundle · Daily Dose of Demotivation","An 18-page printable field guide to doing less, plus the 2027 Anti-Motivation Calendar. Lower your standards. Quit the wrong things. Feel weirdly fine.","") + f'''
+<div class="wrap"><div class="hero">
+ <div>
+  <div class="mono" style="color:var(--lime)">Instant PDF download · Printable</div>
+  <h1>THE ANTI-HUSTLE <span>BUNDLE</span></h1>
+  <p class="sub">An 18-page field guide to lowering your standards, quitting the wrong things and surviving productivity culture at 60% effort. Plus the 2027 Anti-Motivation Calendar.</p>
+  <div class="price" id="buy"><span class="amt" data-price>$7</span><span class="note">one-time · instant download</span></div>
+  <a class="btn" data-buy href="#soon">Get it now (with minimal effort)</a>
+  <p class="small">Launch offer: code <span class="code" data-code>FIRST50</span> — <span data-launch>$2 off for the first 50 buyers</span>.</p>
+  <div class="soon" id="soon"><b>Checkout opens very soon.</b> We're doing this at a sustainable pace. Follow <a href="{IG}">@the.daily.demotivation</a> and we'll post the moment it's live. Meanwhile, grab the <a href="free/Permission-Slip-to-Quit.pdf">free Permission Slip to Quit</a>.</div>
+ </div>
+ <img src="assets/hero.jpg" alt="The Anti-Hustle Field Guide cover, a 2027 calendar page and the Certificate of Bare Minimum Achievement" width="1600" height="1200">
+</div></div>
+
+<section><div class="wrap">
+ <h2>A FEW LINES FROM INSIDE</h2>
+ <div class="lines">
+  <div class="line"><span class="mono">Decline scripts</span>“We're like a family here.” → “Lovely. Then you'll understand I'm leaving at six for dinner with my other family.”</div>
+  <div class="line"><span class="mono">The 60% rule</span>Steady 60% effort beats heroic 110% followed by a three-week collapse on the sofa.</div>
+  <div class="line"><span class="mono">Family edition</span>“So, when are you getting married?” → “Right after my nap. It's a long nap.”</div>
+  <div class="line"><span class="mono">Sticker sheet</span>Mercury is in retrograde (it isn't, but still).</div>
+  <div class="line"><span class="mono">30-day challenge</span>Day 6: Take a nap. Call it research.</div>
+  <div class="line"><span class="mono">The calendar</span>June: Halfway through the year. Halfway is plenty.</div>
+ </div>
+</div></section>
+
+<section class="light"><div class="wrap">
+ <h2>WHAT'S INSIDE</h2>
+ <div class="inside">
+  <div class="card"><h3>Why Motivation Is a Scam</h3><p>Hustle culture vs. reality, the 60% rule, and permission to stop optimising your weekends.</p></div>
+  <div class="card"><h3>The Strategic Quitting Matrix + flowchart</h3><p>Keep it, downsize it, quietly half-ass it, or quit today. Plus a 20-second Quit / Keep / Delay flowchart.</p></div>
+  <div class="card"><h3>30+ copy-paste decline scripts</h3><p>For work, family and weddings. Polite, short, and impossible to argue with.</p></div>
+  <div class="card"><h3>The 30-Day Do-Less Challenge</h3><p>One tiny act of not-trying per day. Missing a day is on theme.</p></div>
+  <div class="card"><h3>Printable worksheets</h3><p>The Not-To-Do List and the Weekly Low-Battery Check-In, with filled-in examples.</p></div>
+  <div class="card"><h3>Stickers, slips &amp; certificates</h3><p>20 “reasons it won't work out” stickers, a Permission Slip to Quit, a Nap Pass, a Licence to Leave the Group Chat, and more.</p></div>
+  <div class="card"><h3>The 2027 Anti-Motivation Calendar</h3><p>12 printable A4 months, one deadpan line each, plus fake holidays like Cancel Plans Day.</p></div>
+  <div class="card"><h3>Ink-saver editions</h3><p>White-page versions of both, so printing doesn't drain your printer's will to live.</p></div>
+ </div>
+ <div class="previews"><img src="assets/pv-05.jpg" alt="Flowchart page" loading="lazy"><img src="assets/pv-07.jpg" alt="Decline scripts page" loading="lazy"><img src="assets/pv-10.jpg" alt="30-day challenge page" loading="lazy"><img src="assets/pv-14.jpg" alt="Sticker sheet page" loading="lazy"></div>
+</div></section>
+
+<section class="lime"><div class="wrap cta">
+ <h2>LOWER EXPECTATIONS. HIGHER SATISFACTION.</h2>
+ <p style="font-size:19px;margin:0 0 20px">18-page guide + 13-page calendar · colour &amp; ink-saver PDFs · instant download · <b data-price>$7</b></p>
+ <a class="btn" style="background:var(--ink);color:var(--lime)" data-buy href="#soon">Get the bundle</a>
+ <p class="small" style="color:#333">Or start with the <a href="free/Permission-Slip-to-Quit.pdf">free Permission Slip to Quit</a>.</p>
+</div></section>
+
+<section class="light faq"><div class="wrap" style="max-width:820px">
+ <h2>FAQ</h2>
+ <details><summary>How do I get the files?</summary><p>Right after payment you're emailed a download link for all files (and you'll see it on the confirmation page). No account needed.</p></details>
+ <details><summary>What format is it?</summary><p>PDFs: an A4 guide and an A4-landscape calendar, each in a colour and an ink-saver edition. They print fine on US Letter too (choose “fit to page”), and work in any PDF app on a tablet.</p></details>
+ <details><summary>Is this a real self-help book?</summary><p>It's a humour guide with genuinely usable bits: the decline scripts and worksheets work. It isn't medical, psychological, career or financial advice.</p></details>
+ <details><summary>Can I share it?</summary><p>Personal use only. Print as many copies as you like for yourself. Please share the link, not the file.</p></details>
+ <details><summary>What's the refund policy?</summary><p>If the files don't download or are broken, we'll fix it or refund you. Email us within 14 days. Details in our <a href="terms/">terms</a>.</p></details>
+ <details><summary>Who handles payment?</summary><p>Checkout is run by Dodo Payments, our merchant of record. They handle the card or UPI payment, taxes and your receipt. We never see your card details.</p></details>
+ <details><summary>Prices in my currency?</summary><p>The price is in USD. Visitors in India see the INR price. Your bank may convert other currencies.</p></details>
+</div></section>
+<script src="assets/config.js"></script><script src="assets/store.js"></script>
+''' + foot("")
+open("index.html","w").write(idx)
+
+thanks = head("Thank you · Daily Dose of Demotivation","Your Anti-Hustle Bundle is on its way.","../") + f'''
+<div class="wrap legal" style="text-align:center;margin:0 auto;padding:40px 22px 80px">
+ <img src="../assets/logo_mark.png" alt="" style="width:140px">
+ <h1>THANK YOU. THAT WAS A LOT OF EFFORT.</h1>
+ <p style="font-size:19px">Your download link is in your inbox, sent by Dodo Payments (our checkout partner). Check spam or promotions if it's being shy.</p>
+ <p>Nothing after a few minutes? Email <a href="mailto:{EMAIL}">{EMAIL}</a> with your order email and we'll sort it out.</p>
+ <h2 style="margin-top:36px">NOW, THE ONLY TASK</h2>
+ <p>Fill in a Permission Slip, post it, and tag <a href="{IG}">@the.daily.demotivation</a>. Then rest. You've earned it. You didn't have to.</p>
+ <p style="margin-top:26px"><a class="btn" href="{IG}">Follow on Instagram</a></p>
+</div>''' + foot("../")
+open("thanks/index.html","w").write(thanks)
+
+privacy = head("Privacy Policy · Daily Dose of Demotivation","Privacy policy for Daily Dose of Demotivation, its store and its social media publishing app.","../") + f'''
+<div class="wrap legal">
+<h1>PRIVACY POLICY</h1>
+<p class="small">Last updated: 28 November 2026</p>
+<p>This policy covers the website at egg3degg.github.io/daily-demotivation-store (and any domain it moves to), the digital products sold there, and the “Daily Dose of Demotivation” publishing app we use to post our own content to Instagram, Facebook and YouTube. “We” means Daily Dose of Demotivation.</p>
+
+<h2>Short version</h2>
+<p>We collect as little as possible. We don't sell data. We don't run ads or trackers on this site.</p>
+
+<h2>Purchases</h2>
+<p>Payments are processed by <b>Dodo Payments</b>, which acts as merchant of record. When you buy, Dodo collects your name, email address, billing country and payment details to process the payment, calculate tax, send your receipt and deliver the download. We receive your name, email, country and order details so we can support your order. We never see or store your full card details. Dodo's own privacy policy applies to the data it processes: <a href="https://dodopayments.com/privacy-policy">dodopayments.com/privacy-policy</a>.</p>
+
+<h2>This website</h2>
+<p>The site is static and hosted on GitHub Pages (or Cloudflare Pages). We don't use cookies, analytics or advertising pixels. The hosting provider may log standard technical data (such as IP address and browser type) for security and performance. A small script in your browser reads your time zone to decide whether to show the INR price; this never leaves your device.</p>
+
+<h2>Our social media publishing app (Meta and Google APIs)</h2>
+<p>We use an app connected to the Meta (Instagram and Facebook) Graph API and the YouTube Data API <b>only to publish and manage content on our own accounts</b>: @the.daily.demotivation on Instagram, our Facebook Page, and @thedailydemotivation on YouTube. The app does not collect, store or process personal data of other users. It may read basic, public engagement data (such as post views or comment counts) on our own posts to understand what's working. Access tokens are stored as encrypted secrets and are used only for these purposes. Our use of data from Google APIs complies with the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+<h2 id="data-deletion">Data deletion</h2>
+<p>You can ask us to delete any personal data we hold about you (for example, your order record or a message you sent us) by emailing <a href="mailto:{EMAIL}">{EMAIL}</a> with the subject “Delete my data”. We'll confirm within 30 days. Some order records may need to be kept for tax and legal reasons; Dodo Payments may also retain transaction records as required by law. If you've interacted with our publishing app through Facebook or Instagram, you can also remove it under your Facebook settings → Apps and Websites, and email us to delete anything associated with it.</p>
+
+<h2>Email</h2>
+<p>If you buy, you'll get transactional emails about your order. We'll only send marketing emails if you've opted in, and every one will have an unsubscribe link.</p>
+
+<h2>Your rights</h2>
+<p>Depending on where you live (for example the EU/UK under GDPR, California under CCPA, or India under the DPDP Act), you may have rights to access, correct, delete or port your data, or object to its processing. Email us and we'll help.</p>
+
+<h2>Children</h2>
+<p>Our products and site are intended for adults (18+). We don't knowingly collect data from children.</p>
+
+<h2>Changes</h2>
+<p>If we change this policy we'll update the date above. Big changes will be noted on this page.</p>
+
+<h2>Contact</h2>
+<p>Email: <a href="mailto:{EMAIL}">{EMAIL}</a> · Instagram: <a href="{IG}">@the.daily.demotivation</a></p>
+<div style="height:40px"></div>
+</div>''' + foot("../")
+open("privacy/index.html","w").write(privacy)
+
+terms = head("Terms & Refunds · Daily Dose of Demotivation","Terms of sale, licence and refund policy.","../") + f'''
+<div class="wrap legal">
+<h1>TERMS &amp; REFUND POLICY</h1>
+<p class="small">Last updated: 28 November 2026</p>
+<h2>What you're buying</h2>
+<p>A digital download: “The Official Anti-Hustle Field Guide” and “The 2027 Anti-Motivation Calendar” as PDF files (colour and ink-saver editions). Nothing physical is shipped.</p>
+<h2>Who sells it</h2>
+<p>Orders are processed by Dodo Payments, our merchant of record and the reseller of these products. Dodo handles payment, tax, invoicing and your receipt. Dodo's terms also apply to the transaction.</p>
+<h2>Licence</h2>
+<p>Your purchase gives you a personal, non-transferable licence to download, view and print the files for your own non-commercial use. You may not resell, share, upload, redistribute, or claim the content as your own. © 2026 Daily Dose of Demotivation. All rights reserved.</p>
+<h2>Refunds</h2>
+<p>Because the files are delivered instantly, sales are generally final. But we're reasonable: if the files don't download, are corrupted, or aren't what was described, email <a href="mailto:{EMAIL}">{EMAIL}</a> within 14 days of purchase with your order email and we'll fix it or refund you in full. If your local consumer law gives you more rights, those apply.</p>
+<h2>Not advice</h2>
+<p>This is a humour product. It isn't medical, psychological, legal, financial or career advice. Please don't make big life decisions based solely on a flowchart. If you're feeling low for a long time, talk to someone you trust or a professional.</p>
+<h2>Liability</h2>
+<p>To the extent allowed by law, our total liability for any claim relating to a purchase is limited to the amount you paid.</p>
+<h2>Contact</h2>
+<p><a href="mailto:{EMAIL}">{EMAIL}</a></p>
+<div style="height:40px"></div>
+</div>''' + foot("../")
+open("terms/index.html","w").write(terms)
