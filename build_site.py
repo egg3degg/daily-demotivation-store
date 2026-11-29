@@ -197,6 +197,7 @@ links = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta nam
  <div class="stack">
   <a class="btn" href="{CHECKOUT}">Get the Demotivation Bundle<span class="sub">$7 / ₹299 · launch code FIRST50DD</span></a>
   <a class="btn ghost" href="../free/">Free Permission Slip to Quit</a>
+  <span class="btn ghost" aria-disabled="true" style="opacity:.6;cursor:default">Personal Demotivation Roast<span class="sub">Coming soon. Patience is, regrettably, required.</span></span>
   <a class="btn ghost" href="{IG}">Instagram</a>
   <a class="btn ghost" href="{YT}">YouTube</a>
   <a class="btn ghost" href="{FB}">Facebook</a>
