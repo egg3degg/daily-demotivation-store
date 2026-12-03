@@ -1,15 +1,36 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Permission Slip to Quit · Daily Dose of Demotivation</title><meta name="description" content="Official permission to stop doing the thing you already know you should stop doing.">
-<meta property="og:title" content="Permission Slip to Quit · Daily Dose of Demotivation"><meta property="og:description" content="Official permission to stop doing the thing you already know you should stop doing."><meta property="og:image" content="https://demotivation.shaolinpanda.com/assets/og.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<title>Permission Slip to Quit · Daily Dose of Demotivation</title><meta name="description" content="Official permission to stop doing the thing you already know you should stop doing. Free PDF.">
+<meta property="og:title" content="Permission Slip to Quit · Daily Dose of Demotivation"><meta property="og:description" content="Official permission to stop doing the thing you already know you should stop doing. Free PDF."><meta property="og:image" content="https://demotivation.shaolinpanda.com/assets/og.jpg"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://demotivation.shaolinpanda.com/free/"><meta property="og:url" content="https://demotivation.shaolinpanda.com/free/"><link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../assets/site.css"></head><body>
 <div class="wrap"><nav><a class="brand" href="../"><img src="../assets/logo_mark.png" alt=""><span>DAILY DOSE OF <b>DE</b>MOTIVATION</span></a><a class="btn ghost" href="../#buy">Get the bundle</a></nav></div>
-<div class="wrap legal" style="text-align:center;margin:0 auto;padding:40px 22px 80px">
+<div class="wrap legal" style="text-align:center;margin:0 auto;padding:40px 22px 80px;max-width:640px">
  <img src="../assets/logo_mark.png" alt="" style="width:140px">
  <h1>PERMISSION SLIP TO QUIT</h1>
  <p style="font-size:19px">Official permission to stop doing the thing you already know you should stop doing. Print it, fill it in, and stop apologising.</p>
- <p style="margin-top:26px"><a class="btn" href="Permission-Slip-to-Quit.pdf">Download the free PDF</a></p>
+ <form id="signup" class="signup" method="post" action="https://ddd-signup.shambhala-casting.workers.dev/subscribe" style="margin-top:28px">
+  <label for="email" class="small" style="display:block;margin-bottom:8px">Pop your email in and the free PDF is yours. We'll send the occasional deadpan note (a few a month at most) and every one has a one-click unsubscribe.</label>
+  <input id="email" name="email" type="email" required autocomplete="email" placeholder="you@example.com" style="width:100%;box-sizing:border-box;padding:14px;border-radius:6px;border:2px solid var(--cream);background:#1f211d;color:var(--cream);font-size:17px">
+  <input type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0;height:0;width:0">
+  <input type="hidden" name="source" value="free-page">
+  <p style="margin-top:16px"><button class="btn" type="submit">Send me the free PDF</button></p>
+  <p id="msg" class="small" role="status" aria-live="polite" style="min-height:1.4em"></p>
+ </form>
+ <p class="small" style="margin-top:6px">Prefer not to? <a href="Permission-Slip-to-Quit.pdf">Just download the PDF</a>, no email needed. See our <a href="../privacy/">privacy policy</a>.</p>
  <p class="small" style="margin-top:22px"><a href="../links/">All links</a> · <a href="../">The store</a></p>
-</div><footer><div class="wrap"><div class="row">
+</div>
+<script>
+(function(){
+  var f=document.getElementById('signup'),m=document.getElementById('msg');
+  if(!f||!window.fetch)return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();m.textContent='One moment...';
+    fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+      .then(function(r){return r.json().then(function(j){return {ok:r.ok&&j.ok,j:j};});})
+      .then(function(x){ if(x.ok){location.href='thanks/';} else {m.textContent=(x.j&&x.j.message)||'Something went wrong. You can still download the PDF below.';} })
+      .catch(function(){m.textContent='Could not reach the signup. You can still download the PDF with the link below.';});
+  });
+})();
+</script><footer><div class="wrap"><div class="row">
 <div>© 2026 Daily Dose of Demotivation. Made with roughly 60% effort.</div>
 <div><a href="../links/">Links</a> · <a href="https://www.instagram.com/the.daily.demotivation/">Instagram</a> · <a href="https://www.youtube.com/@thedailydemotivation">YouTube</a> · <a href="https://www.facebook.com/profile.php?id=61597256720639">Facebook</a> · <a href="../privacy/">Privacy</a> · <a href="../terms/">Terms &amp; refunds</a> · <a href="mailto:nothing@shaolinpanda.com">Contact</a></div>
 </div></div></footer></body></html>
