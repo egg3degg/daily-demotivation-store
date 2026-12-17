@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#141413">
+<meta name="description" content="The Secret Santa Excuse Generator from Daily Dose of Demotivation: the least-effort gift and the line to say when you hand it over. Nothing is stored or sent.">
+<meta property="og:title" content="The Secret Santa Excuse Generator">
+<meta property="og:description" content="The least-effort gift, and the line to say when you hand it over.">
+<meta property="og:type" content="website">
+<title>The Secret Santa Excuse Generator — Daily Dose of Demotivation</title>
+<link rel="preload" href="fonts/DMSerifDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%23141413'/><circle cx='16' cy='16' r='7' fill='%23B23A2A'/></svg>">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main" class="stage">
+
+  <section id="form" class="panel" aria-labelledby="title">
+    <p class="kicker">Daily Dose of Demotivation presents</p>
+    <h1 id="title" class="serif">The Secret Santa<br><em>Excuse Generator.</em></h1>
+    <p class="lede">The least-effort gift, and the line to say when you hand it over.</p>
+
+    <form id="santa" novalidate>
+      <div class="field">
+        <label for="name">Their name <span class="opt">(optional, stays on your phone)</span></label>
+        <input id="name" name="name" type="text" maxlength="18" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Leave blank for 'them'">
+      </div>
+
+      <fieldset class="field">
+        <legend>Budget</legend>
+        <div class="opts">
+          <label><input type="radio" name="budget" value="low"><span>Under 500. Currency of your choice.</span></label>
+          <label><input type="radio" name="budget" value="mid"><span>500 to 1,000. Reasonable. Suspiciously.</span></label>
+          <label><input type="radio" name="budget" value="high"><span>1,000 or more. Bold.</span></label>
+          <label><input type="radio" name="budget" value="over"><span>They spent more than the limit. Noted.</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset class="field">
+        <legend>Who are they to you?</legend>
+        <div class="opts">
+          <label><input type="radio" name="rel" value="desk"><span>Desk neighbour.</span></label>
+          <label><input type="radio" name="rel" value="manager"><span>Manager.</span></label>
+          <label><input type="radio" name="rel" value="stranger"><span>Someone you've never spoken to.</span></label>
+          <label><input type="radio" name="rel" value="fish"><span>The person who microwaves fish.</span></label>
+        </div>
+      </fieldset>
+
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button type="submit" class="btn primary big">Find my excuse</button>
+    </form>
+    <p class="fine">No sign-up. No tracking. Nothing is saved or sent anywhere. The name never leaves this page.</p>
+    <p class="fine handle">@the.daily.demotivation</p>
+  </section>
+
+  <section id="result" class="result" aria-labelledby="giftLabel" hidden>
+    <div class="door-top">
+      <button type="button" class="btn ghost" id="backBtn">&larr; Start over</button>
+      <span id="counter" class="mono"></span>
+    </div>
+    <div class="result-body" id="resultBody">
+      <p class="for mono" id="forLine"></p>
+      <p class="label" id="giftLabel">The gift</p>
+      <p class="gift serif" id="gift"></p>
+      <p class="label say">Say this when you hand it over</p>
+      <p class="line serif" id="line"></p>
+      <p class="tag mono" id="tag"></p>
+    </div>
+    <div class="result-actions">
+      <button type="button" class="btn primary big" id="worseBtn">Give me a worse one</button>
+      <button type="button" class="btn big" id="saveBtn">Save as image</button>
+      <p class="share-hint">1080 &times; 1920, made on your phone. Not sent anywhere.</p>
+    </div>
+    <p class="wm mono">@the.daily.demotivation</p>
+  </section>
+
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="lines.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
