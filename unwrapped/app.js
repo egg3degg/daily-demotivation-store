@@ -109,7 +109,7 @@
       '<input id="goal" type="text" maxlength="60" placeholder="Your 2027 goal, e.g. go to the gym">' +
       '<button type="submit" class="btn">Go</button></form>' +
       '<p class="out" id="dmOut" role="status" aria-live="polite" hidden></p>' +
-      '<p class="wm">' + HANDLE + '</p></div>';
+      '<p class="wm">' + HANDLE + '</p><p class="store-foot"><a href="https://demotivation.shaolinpanda.com/">Twelve more months of this: the 2027 Demotivational Calendar &amp; Field Guide &rarr;</a></p></div>';
   }
 
   function render() {
